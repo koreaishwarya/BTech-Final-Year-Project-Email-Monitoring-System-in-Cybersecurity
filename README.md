@@ -8,6 +8,7 @@ Institution: Usha Mittal Institute of Technology, SNDT Women's University, Mumba
 Email is a widely used communication channel and a frequent target for cyberattacks. This project demonstrates a modular email monitoring solution that analyses email-related information, highlights suspicious activity, and presents security findings in a dashboard.
 
 The system design includes an email ingestion and content-extraction stage, threat-analysis modules, risk classification, alert generation, logging, and dashboard visualization.
+
 🎯 Objectives
 - Detect spam and phishing emails.
 - Identify potentially malicious links and unsafe attachments.
@@ -15,6 +16,7 @@ The system design includes an email ingestion and content-extraction stage, thre
 - Generate alerts for suspicious or high-risk activity.
 - Maintain email logs for monitoring and analysis.
 - Incorporate sender reputation scoring and behavioral analysis into the system design.
+
 ✨ Features
 Core monitoring features
 - Email content scanning: Extract and review sender information, subject, and message content.
@@ -26,6 +28,7 @@ Core monitoring features
 - Alerts and notifications: Surface suspicious activity for review.
 - Email logging: Keep monitoring records for analysis.
 - Dashboard visualization: Present email-processing statistics, threat metrics, alerts, and trends.
+
 Advanced capabilities in the project design
 - Sender reputation scoring
 - User and Entity Behavior Analytics (UEBA)
@@ -33,6 +36,7 @@ Advanced capabilities in the project design
 - Risk-based classification
 - Automated alert generation
 - Real-time dashboard analytics
+
 🔄 System Workflow
 1. Email sources: The proposed workflow accepts email data from sources such as Gmail, Outlook, SMTP servers, and external gateways.
 2. Email ingestion: Extract sender details, subject, body content, links, and attachments.
@@ -41,6 +45,7 @@ Advanced capabilities in the project design
 5. Risk classification: Categorize the email as Safe, Suspicious, or Dangerous based on its risk assessment.
 6. Alerting and logging: Generate alerts for high-risk findings and maintain records for monitoring.
 7. Dashboard: Display security metrics, threat feeds, alerts, and trend information.
+
 🧰 Technology Stack
 Technology	Purpose
 React.js	Frontend user interface
@@ -56,12 +61,14 @@ npm	Package management
 Local Storage API	Client-side data storage
 Git & GitHub	Version control and project hosting
 Visual Studio Code	Development environment
+
 🖥️ Dashboard and Outputs
 The presentation includes the following example interface outputs:
 - Security dashboard: Email processing statistics, detected threats, risk indicators, active alerts, and AI-action metrics (presentation, page 16).
 - Live threat feed and security alerts: Example phishing and malware findings with alert confidence information 
 - Threat trend analysis: A dashboard chart showing changes in detected threat activity (page 18).
 Add your own application screenshots to a screenshots/ directory and link them here. The figures in the academic presentation are illustrative project outputs; do not treat the displayed sample figures as verified production measurements.
+
 🚀 Future Scope
 - Integrate and validate machine-learning or deep-learning models for threat detection.
 - Connect to real-time threat-intelligence sources.
@@ -69,11 +76,13 @@ Add your own application screenshots to a screenshots/ directory and link them h
 - Integrate with SIEM and SOAR platforms.
 - Add NLP-based email content analysis.
 - Extend the solution for enterprise-scale deployment.
+
 📚 References
 - A. K. Jain and B. B. Gupta, “Phishing Detection: Analysis of Visual Similarity Based Approaches,” 2020.
 - William Stallings, Cryptography and Network Security, Pearson, 2017.
 - OWASP Foundation
 - NIST
+
 👩‍💻 Project Information
 Project title: Email Monitoring System in Cybersecurity
 Presented by: Aishwarya Gopal Kore
